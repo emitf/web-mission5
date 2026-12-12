@@ -1,12 +1,19 @@
+import Header from "./components/Header.jsx";
+import Hero from "./components/Hero.jsx";
 import { useTheme } from "./hooks/useTheme.js";
 
 function App() {
-  // Applies the saved (or system) light / dark theme.
-  // The toggle button arrives with the header in the next stage.
-  useTheme();
+  // Light / dark theme: applied to <html>, toggled from the header
+  const { theme, toggleTheme } = useTheme();
 
-  // The landing page sections (header, hero, features...) go here.
-  return <main className="mx-auto max-w-page px-5 md:px-8" />;
+  return (
+    <>
+      <Header theme={theme} onToggleTheme={toggleTheme} />
+      <main>
+        <Hero />
+      </main>
+    </>
+  );
 }
 
 export default App;
