@@ -8,7 +8,7 @@ import SectionHeading from "./SectionHeading.jsx";
 const reasons = [
   {
     title: "You have money in more than one place",
-    text: "A couple of banks, a savings account, some cash in your wallet.",
+    text: "A couple of banks, a savings account, cash savings at home.",
   },
   {
     title: "You use more than one currency",
