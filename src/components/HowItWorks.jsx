@@ -20,7 +20,7 @@ const steps = [
   {
     icon: "eye",
     title: "See your real total",
-    text: "Everything added up and converted, plus what friends owe you. And how it changes over time.",
+    text: "Everything added up and converted, plus what you owe and are owed. And how it changes over time.",
   },
 ];
 

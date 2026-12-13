@@ -119,8 +119,8 @@ function Hero() {
           </h1>
 
           <p className="mx-auto mt-6 max-w-xl text-lg text-ink-600 lg:mx-0 dark:text-ink-300">
-            Your banks, your savings and the cash in your wallet, in any currency, plus the money
-            friends owe you. All in one total. Just update your balances whenever you check.
+            Your banks, your savings and the cash in your wallet, in any currency, plus what you
+            owe friends and what they owe you. All in one total. Just update your balances whenever you check.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-center lg:justify-start">

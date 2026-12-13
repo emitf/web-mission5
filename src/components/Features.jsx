@@ -89,7 +89,7 @@ function Features() {
     >
       <div className="mx-auto max-w-page">
         <SectionHeading eyebrow="Features" title="See where you stand">
-          Your balances, your currencies and what friends owe you, all in one view.
+          Your balances, your currencies and who owes who, all in one view.
         </SectionHeading>
 
         <div className="mt-14 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
@@ -123,7 +123,7 @@ function Features() {
           <FeatureCard
             icon="users"
             title="IOUs with friends"
-            text="Keep track of who owes who. When they pay you back, pick the account and it updates."
+            text="Money friends owe you and money you owe them. When it's paid, pick the account and it updates."
           >
             <ul className="space-y-2 text-sm tabular-nums">
               <li className="flex justify-between gap-4 rounded-tile bg-gain-50 px-3 py-2 text-gain-700 dark:bg-gain-900 dark:text-gain-100">
