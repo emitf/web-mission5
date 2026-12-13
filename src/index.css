@@ -55,6 +55,7 @@
   --color-mist-200: #cfe4f9;
   --color-mist-400: #6aaef0;
   --color-mist-600: #2f80d1;
+  --color-mist-700: #24609f; /* text on mist tints (readable contrast) */
   --color-mist-900: #16263a;
 
   /* Colours with meaning, only where money goes up or down */
@@ -103,6 +104,12 @@
 
   body {
     @apply bg-white font-sans text-ink-900 antialiased dark:bg-ink-950 dark:text-ink-100;
+  }
+
+  /* Hide the default triangle of <details> in Safari (the FAQ uses its
+     own + icon). Other browsers hide it with list-none on <summary>. */
+  summary::-webkit-details-marker {
+    display: none;
   }
 
   h1,

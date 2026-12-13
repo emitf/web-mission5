@@ -41,8 +41,8 @@ function AppMockup() {
           <span className="rounded-full bg-white px-2.5 py-1 shadow-soft dark:bg-ink-700 dark:shadow-none">
             €
           </span>
-          <span className="px-2.5 py-1 text-ink-500 dark:text-ink-400">$</span>
-          <span className="px-2.5 py-1 text-ink-500 dark:text-ink-400">£</span>
+          <span className="px-2.5 py-1 text-ink-600 dark:text-ink-400">$</span>
+          <span className="px-2.5 py-1 text-ink-600 dark:text-ink-400">£</span>
         </div>
       </div>
 
@@ -66,7 +66,7 @@ function AppMockup() {
         {accounts.map((account) => (
           <li key={account.name} className="flex items-center justify-between gap-3 py-3">
             <div className="flex items-center gap-3">
-              <span className="flex size-9 items-center justify-center rounded-tile bg-mist-100 font-display text-sm font-bold text-mist-600 dark:bg-mist-900 dark:text-mist-400">
+              <span className="flex size-9 items-center justify-center rounded-tile bg-mist-100 font-display text-sm font-bold text-mist-700 dark:bg-mist-900 dark:text-mist-400">
                 {account.name[0]}
               </span>
               <div>
