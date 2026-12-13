@@ -10,7 +10,7 @@ const steps = [
   {
     icon: "wallet",
     title: "Add your accounts",
-    text: "Banks, savings and cash, in euros or dollars. Just the name and how much is in it now.",
+    text: "Banks, savings and cash, in any currency. Just the name and how much is in it now.",
   },
   {
     icon: "refresh",
@@ -29,7 +29,7 @@ function HowItWorks() {
     <section id="how-it-works" className="scroll-mt-16 px-5 py-20 md:px-8 md:py-28">
       <div className="mx-auto max-w-page">
         <SectionHeading eyebrow="How it works" title="Three steps, one minute a week">
-          No receipts, no categories, no budgets to keep up with.
+          All you need is what's in each account right now.
         </SectionHeading>
 
         <ol className="mt-14 flex flex-col gap-10 md:flex-row md:gap-8">

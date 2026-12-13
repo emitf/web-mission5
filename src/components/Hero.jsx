@@ -14,8 +14,8 @@ const accounts = [
 ];
 
 const points = [
-  "No expense tracking",
-  "Euros and dollars, real rates",
+  "Just your balances, no transactions",
+  "Any currency, real rates",
   "IOUs with friends",
 ];
 
@@ -42,6 +42,7 @@ function AppMockup() {
             €
           </span>
           <span className="px-2.5 py-1 text-ink-500 dark:text-ink-400">$</span>
+          <span className="px-2.5 py-1 text-ink-500 dark:text-ink-400">£</span>
         </div>
       </div>
 
@@ -109,7 +110,7 @@ function Hero() {
         <div className="text-center lg:text-left">
           <p className="inline-flex items-center gap-2 rounded-full border border-brand-200 bg-white px-3 py-1 text-sm font-medium text-brand-700 dark:border-brand-800 dark:bg-brand-950 dark:text-brand-200">
             <span className="size-2 rounded-full bg-gain-600 dark:bg-gain-400" aria-hidden="true" />
-            No expense tracking needed
+            Track your totals, not every expense
           </p>
 
           <h1 className="mt-6 text-5xl font-extrabold text-ink-950 md:text-6xl xl:text-hero dark:text-white">
@@ -118,7 +119,7 @@ function Hero() {
           </h1>
 
           <p className="mx-auto mt-6 max-w-xl text-lg text-ink-600 lg:mx-0 dark:text-ink-300">
-            Your banks, your savings, the cash in your wallet, euros and dollars, and the money
+            Your banks, your savings and the cash in your wallet, in any currency, plus the money
             friends owe you. All in one total. Just update your balances whenever you check.
           </p>
 

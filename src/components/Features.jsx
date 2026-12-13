@@ -88,15 +88,15 @@ function Features() {
       className="scroll-mt-16 bg-ink-50 px-5 py-20 md:px-8 md:py-28 dark:bg-ink-900/40"
     >
       <div className="mx-auto max-w-page">
-        <SectionHeading eyebrow="Features" title="Everything you own, nothing you don't need">
-          Built for people who want to know where they stand, not where every coffee went.
+        <SectionHeading eyebrow="Features" title="See where you stand">
+          Your balances, your currencies and what friends owe you, all in one view.
         </SectionHeading>
 
         <div className="mt-14 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
           <FeatureCard
             icon="wallet"
             title="One total, every account"
-            text="Banks, savings and cash side by side, added up into a single number you can trust."
+            text="All your banks, savings and cash in one list, added up into a single total."
             className="md:col-span-2 xl:row-span-2"
           >
             <TotalBreakdown />
@@ -104,12 +104,20 @@ function Features() {
 
           <FeatureCard
             icon="swap"
-            title="Euros and dollars"
-            text="Switch your total between € and $ with the real rate from the European Central Bank."
+            title="Any currency"
+            text="Keep each account in its own currency and see your total in whichever one you like, with real exchange rates."
           >
-            <p className="font-display text-2xl font-bold tabular-nums">
-              €1 = <span className="text-brand-600 dark:text-brand-400">$1.0796</span>
-            </p>
+            <p className="font-display text-2xl font-bold tabular-nums">€1 =</p>
+            <ul className="mt-2 flex flex-wrap gap-2 text-sm font-semibold tabular-nums">
+              {["$1.0796", "£0.8412", "¥168.40", "CHF 0.9381"].map((rate) => (
+                <li
+                  key={rate}
+                  className="rounded-full bg-brand-50 px-3 py-1 text-brand-700 dark:bg-brand-950 dark:text-brand-200"
+                >
+                  {rate}
+                </li>
+              ))}
+            </ul>
           </FeatureCard>
 
           <FeatureCard
