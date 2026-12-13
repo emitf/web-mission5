@@ -53,7 +53,6 @@
   --color-mist-400: #6aaef0;
   --color-mist-600: #2f80d1;
   --color-mist-700: #24609f; /* text on mist tints (readable contrast) */
-  --color-mist-900: #16263a;
 
   /* Colours with meaning, only where money goes up or down */
   --color-gain-50: #ecfdf3;
@@ -61,13 +60,11 @@
   --color-gain-400: #4ade80;
   --color-gain-600: #16a34a;
   --color-gain-700: #15803d;
-  --color-gain-900: #14532d;
 
   --color-loss-50: #fef2f2;
   --color-loss-100: #fee2e2;
   --color-loss-400: #f87171;
   --color-loss-700: #b91c1c;
-  --color-loss-900: #7f1d1d;
 
   /* Type: a characterful display font for headings, Inter for text
      (Inter is also the app's font). */

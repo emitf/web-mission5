@@ -22,7 +22,7 @@ const points = [
 function AppMockup() {
   return (
     <div
-      className="mx-auto w-full max-w-sm animate-fade-up-late rounded-3xl border border-white/70 bg-white/60 p-5 shadow-lift backdrop-blur-xl motion-reduce:animate-none dark:border-white/10 dark:bg-white/5 dark:shadow-glow-lg"
+      className="mx-auto w-full max-w-sm animate-fade-up-late rounded-card border border-white/70 bg-white/60 p-5 shadow-lift backdrop-blur-xl motion-reduce:animate-none dark:border-white/10 dark:bg-white/5 dark:shadow-glow-lg"
       aria-label="Preview of the Clear Count app"
       role="img"
     >
@@ -116,7 +116,7 @@ function Hero() {
           </p>
 
           <h1 className="mt-6 text-5xl font-extrabold text-ink-950 md:text-6xl xl:text-hero dark:text-white">
-            Know what you <span className="bg-linear-to-r from-brand-600 via-mist-600 to-gain-600 bg-clip-text text-transparent dark:from-brand-300 dark:via-mist-400 dark:to-gain-400">
+            Know what you <span className="bg-linear-to-r from-brand-600 via-mist-600 to-gain-700 bg-clip-text text-transparent dark:from-brand-300 dark:via-mist-400 dark:to-gain-400">
               actually
             </span>{" "}
             have.
