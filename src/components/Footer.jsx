@@ -34,7 +34,7 @@ function Footer() {
                 <li key={link.href}>
                   <a
                     href={link.href}
-                    className="text-ink-600 transition-colors hover:text-brand-700 dark:text-ink-300 dark:hover:text-brand-300"
+                    className="rounded-sm text-ink-600 transition-colors hover:text-brand-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-600 dark:text-ink-300 dark:hover:text-brand-300 dark:focus-visible:outline-brand-400"
                   >
                     {link.label}
                   </a>

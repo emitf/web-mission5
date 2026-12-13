@@ -14,8 +14,16 @@ function App() {
 
   return (
     <>
+      {/* Skip link: invisible until you press Tab, then it lets keyboard
+          users jump past the header straight to the content. */}
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-30 focus:rounded-full focus:bg-brand-600 focus:px-5 focus:py-3 focus:font-semibold focus:text-white focus:shadow-lift"
+      >
+        Skip to content
+      </a>
       <Header theme={theme} onToggleTheme={toggleTheme} />
-      <main>
+      <main id="main">
         <Hero />
         <HowItWorks />
         <Features />

@@ -22,7 +22,7 @@ const points = [
 function AppMockup() {
   return (
     <div
-      className="mx-auto w-full max-w-sm rounded-3xl border border-ink-100 bg-white p-5 shadow-lift dark:border-ink-800 dark:bg-ink-900 dark:shadow-none"
+      className="mx-auto w-full max-w-sm animate-fade-up-late rounded-3xl border border-ink-100 bg-white p-5 shadow-lift motion-reduce:animate-none dark:border-ink-800 dark:bg-ink-900 dark:shadow-none"
       aria-label="Preview of the Clear Count app"
       role="img"
     >
@@ -107,7 +107,9 @@ function Hero() {
     >
       <div className="mx-auto grid max-w-page items-center gap-12 px-5 py-14 md:px-8 md:py-20 lg:grid-cols-2 lg:gap-16 xl:py-28">
         {/* Text */}
-        <div className="text-center lg:text-left">
+        {/* Text: fades up on load, then the mock-up follows (animate-fade-up-late).
+            motion-reduce: no animation for people who turned motion off. */}
+        <div className="animate-fade-up text-center motion-reduce:animate-none lg:text-left">
           <p className="inline-flex items-center gap-2 rounded-full border border-brand-200 bg-white px-3 py-1 text-sm font-medium text-brand-700 dark:border-brand-800 dark:bg-brand-950 dark:text-brand-200">
             <span className="size-2 rounded-full bg-gain-600 dark:bg-gain-400" aria-hidden="true" />
             Track your totals, not every expense

@@ -19,7 +19,6 @@
      Clear Count palette below, so colours stay consistent. */
   --color-*: initial;
   --color-white: #ffffff;
-  --color-black: #000000;
 
   /* Brand purple, the same #6d5bd0 as the Clear Count app (brand-600).
      Used for the main actions and the logo. */
@@ -50,9 +49,7 @@
   --color-ink-950: #0f1115;
 
   /* Mist: the soft light-blue tints the app uses for tiles and icons */
-  --color-mist-50: #f4f8fd;
   --color-mist-100: #eaf4fd;
-  --color-mist-200: #cfe4f9;
   --color-mist-400: #6aaef0;
   --color-mist-600: #2f80d1;
   --color-mist-700: #24609f; /* text on mist tints (readable contrast) */
@@ -69,7 +66,6 @@
   --color-loss-50: #fef2f2;
   --color-loss-100: #fee2e2;
   --color-loss-400: #f87171;
-  --color-loss-600: #dc2626;
   --color-loss-700: #b91c1c;
   --color-loss-900: #7f1d1d;
 
@@ -92,6 +88,24 @@
 
   /* Page width: max-w-page */
   --container-page: 72rem;
+
+  /* Entrance animation (bonus): registered here, so Tailwind creates the
+     utilities animate-fade-up and animate-fade-up-late. The "late" one
+     starts 0.25s after, so two elements can come in one after the other.
+     `both` keeps the element hidden before it starts. */
+  --animate-fade-up: fade-up 0.7s ease-out both;
+  --animate-fade-up-late: fade-up 0.7s 0.25s ease-out both;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(1.5rem);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
 }
 
 @layer base {

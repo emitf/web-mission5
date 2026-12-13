@@ -3,7 +3,7 @@
 // Mobile first: on small screens only the logo, the theme toggle and a
 // menu button are shown, and the links open in a panel underneath.
 // From md (768px) up, the links sit in the bar and the menu button hides.
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Button from "./Button.jsx";
 import Icon from "./Icon.jsx";
 
@@ -21,13 +21,34 @@ function Header({ theme, onToggleTheme }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const isDark = theme === "dark";
 
+  // While the menu is open: close it with Escape, and also when the
+  // screen gets wide enough (md, 768px) to show the normal links.
+  useEffect(() => {
+    if (!menuOpen) return;
+
+    const onKeyDown = (event) => {
+      if (event.key === "Escape") setMenuOpen(false);
+    };
+    const wide = window.matchMedia("(min-width: 48rem)");
+    const onResize = () => {
+      if (wide.matches) setMenuOpen(false);
+    };
+
+    window.addEventListener("keydown", onKeyDown);
+    wide.addEventListener("change", onResize);
+    return () => {
+      window.removeEventListener("keydown", onKeyDown);
+      wide.removeEventListener("change", onResize);
+    };
+  }, [menuOpen]);
+
   return (
     <header className="sticky top-0 z-20 border-b border-ink-100 bg-white/80 backdrop-blur-md dark:border-ink-800 dark:bg-ink-950/80">
       <div className="mx-auto flex h-16 max-w-page items-center justify-between gap-4 px-5 md:px-8">
         {/* Logo */}
         <a
           href="#top"
-          className="flex items-center gap-2.5 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-600"
+          className="flex items-center gap-2.5 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-600 dark:focus-visible:outline-brand-400"
         >
           <img src="/favicon.svg" alt="" className="size-9" />
           <span className="font-display text-lg font-bold tracking-tight">Clear Count</span>
@@ -40,7 +61,7 @@ function Header({ theme, onToggleTheme }) {
               <li key={link.href}>
                 <a
                   href={link.href}
-                  className="text-ink-600 transition-colors hover:text-brand-700 dark:text-ink-300 dark:hover:text-brand-300"
+                  className="rounded-sm text-ink-600 transition-colors hover:text-brand-700 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-brand-600 dark:text-ink-300 dark:hover:text-brand-300 dark:focus-visible:outline-brand-400"
                 >
                   {link.label}
                 </a>
@@ -93,7 +114,7 @@ function Header({ theme, onToggleTheme }) {
                 <a
                   href={link.href}
                   onClick={() => setMenuOpen(false)}
-                  className="block rounded-tile px-3 py-3 font-medium text-ink-700 hover:bg-ink-50 dark:text-ink-200 dark:hover:bg-ink-900"
+                  className="block rounded-tile px-3 py-3 font-medium text-ink-700 hover:bg-ink-50 focus-visible:outline-2 focus-visible:outline-brand-600 dark:text-ink-200 dark:hover:bg-ink-900 dark:focus-visible:outline-brand-400"
                 >
                   {link.label}
                 </a>
