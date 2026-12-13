@@ -39,7 +39,7 @@ function HowItWorks() {
               className="flex-1 border-l-2 border-brand-200 pl-6 md:border-t-2 md:border-l-0 md:pt-8 md:pl-0 dark:border-brand-800"
             >
               <div className="flex items-center gap-3">
-                <span className="flex size-12 items-center justify-center rounded-tile bg-brand-600 text-white dark:bg-brand-500">
+                <span className="flex size-12 items-center justify-center rounded-tile bg-linear-to-br from-brand-500 to-mist-600 text-white shadow-glow">
                   <Icon name={step.icon} className="size-6" />
                 </span>
                 <span className="font-display text-sm font-bold text-brand-700 tabular-nums dark:text-brand-300">

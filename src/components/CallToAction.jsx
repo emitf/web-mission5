@@ -9,7 +9,7 @@ import Icon from "./Icon.jsx";
 function CallToAction() {
   return (
     <section id="get-started" className="scroll-mt-16 px-5 py-20 md:px-8 md:py-28">
-      <div className="mx-auto flex max-w-page flex-col items-center rounded-card bg-brand-600 px-6 py-14 text-center shadow-lift md:px-12 md:py-20 dark:bg-brand-900 dark:shadow-none">
+      <div className="mx-auto flex max-w-page flex-col items-center rounded-card bg-linear-to-br from-brand-600 via-brand-700 to-brand-900 px-6 py-14 text-center shadow-glow-lg md:px-12 md:py-20 dark:from-brand-700 dark:via-brand-800 dark:to-brand-950">
         <h2 className="max-w-2xl text-3xl font-extrabold text-balance text-white md:text-5xl">
           Know your number in five minutes
         </h2>

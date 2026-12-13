@@ -13,9 +13,9 @@ import SectionHeading from "./SectionHeading.jsx";
 function FeatureCard({ icon, title, text, className = "", children }) {
   return (
     <article
-      className={`group flex flex-col rounded-card border border-ink-100 bg-white p-6 shadow-soft transition duration-300 hover:-translate-y-1 hover:shadow-lift motion-reduce:transition-none motion-reduce:hover:translate-y-0 md:p-8 dark:border-ink-800 dark:bg-ink-900 dark:shadow-none dark:hover:border-ink-700 ${className}`}
+      className={`group flex flex-col rounded-card border border-white/70 bg-white/60 p-6 shadow-soft backdrop-blur-xl transition duration-300 hover:-translate-y-1 hover:border-brand-300 hover:shadow-glow motion-reduce:transition-none motion-reduce:hover:translate-y-0 md:p-8 dark:border-white/10 dark:bg-white/5 dark:shadow-none dark:hover:border-brand-400/50 dark:hover:shadow-glow ${className}`}
     >
-      <span className="flex size-11 items-center justify-center rounded-tile bg-mist-100 text-mist-600 transition-colors group-hover:bg-brand-600 group-hover:text-white dark:bg-mist-900 dark:text-mist-400 dark:group-hover:bg-brand-500 dark:group-hover:text-white">
+      <span className="flex size-11 items-center justify-center rounded-tile bg-linear-to-br from-brand-500 to-mist-600 text-white transition duration-300 group-hover:shadow-glow">
         <Icon name={icon} />
       </span>
       <h3 className="mt-5 text-xl font-bold text-ink-950 dark:text-white">{title}</h3>
@@ -35,9 +35,9 @@ const parts = [
 
 function TotalBreakdown() {
   return (
-    <div className="rounded-tile bg-ink-50 p-5 dark:bg-ink-950">
+    <div className="rounded-tile bg-ink-50/70 p-5 dark:bg-ink-950/60">
       <div className="flex items-baseline justify-between gap-4">
-        <p className="text-sm text-ink-500 dark:text-ink-400">Total</p>
+        <p className="text-sm text-ink-600 dark:text-ink-300">Total</p>
         <p className="font-display text-3xl font-bold tabular-nums">€4,218.50</p>
       </div>
       {/* Stacked bar: each account's share of the total */}
@@ -85,7 +85,7 @@ function Features() {
   return (
     <section
       id="features"
-      className="scroll-mt-16 bg-ink-50 px-5 py-20 md:px-8 md:py-28 dark:bg-ink-900/40"
+      className="scroll-mt-16 bg-ink-50 bg-aurora px-5 py-20 md:px-8 md:py-28 dark:bg-ink-900/40"
     >
       <div className="mx-auto max-w-page">
         <SectionHeading eyebrow="Features" title="See where you stand">
@@ -112,7 +112,7 @@ function Features() {
               {["$1.0796", "£0.8412", "¥168.40", "CHF 0.9381"].map((rate) => (
                 <li
                   key={rate}
-                  className="rounded-full bg-brand-50 px-3 py-1 text-brand-700 dark:bg-brand-950 dark:text-brand-200"
+                  className="rounded-full bg-brand-50 px-3 py-1 text-brand-700 dark:bg-brand-400/15 dark:text-brand-200"
                 >
                   {rate}
                 </li>
@@ -126,11 +126,11 @@ function Features() {
             text="Money friends owe you and money you owe them. When it's paid, pick the account and it updates."
           >
             <ul className="space-y-2 text-sm tabular-nums">
-              <li className="flex justify-between gap-4 rounded-tile bg-gain-50 px-3 py-2 text-gain-700 dark:bg-gain-900 dark:text-gain-100">
+              <li className="flex justify-between gap-4 rounded-tile bg-gain-50 px-3 py-2 text-gain-700 dark:bg-gain-400/15 dark:text-gain-100">
                 <span>Marta owes you</span>
                 <span className="font-semibold">+€120.00</span>
               </li>
-              <li className="flex justify-between gap-4 rounded-tile bg-loss-50 px-3 py-2 text-loss-700 dark:bg-loss-900 dark:text-loss-100">
+              <li className="flex justify-between gap-4 rounded-tile bg-loss-50 px-3 py-2 text-loss-700 dark:bg-loss-400/15 dark:text-loss-100">
                 <span>You owe Leo</span>
                 <span className="font-semibold">−€45.00</span>
               </li>
@@ -151,7 +151,7 @@ function Features() {
             title="Broken data never counts"
             text="If something looks wrong, it goes to a review box instead of silently changing your total."
           >
-            <div className="rounded-tile border border-loss-100 bg-loss-50 p-3 text-sm dark:border-loss-900 dark:bg-ink-950">
+            <div className="rounded-tile border border-loss-100 bg-loss-50 p-3 text-sm dark:border-loss-400/30 dark:bg-loss-400/10">
               <p className="font-semibold text-loss-700 dark:text-loss-400">Needs review</p>
               <p className="mt-1 text-ink-600 dark:text-ink-300">
                 “Old piggy bank”: the balance isn't a number.

@@ -22,14 +22,14 @@ const points = [
 function AppMockup() {
   return (
     <div
-      className="mx-auto w-full max-w-sm animate-fade-up-late rounded-3xl border border-ink-100 bg-white p-5 shadow-lift motion-reduce:animate-none dark:border-ink-800 dark:bg-ink-900 dark:shadow-none"
+      className="mx-auto w-full max-w-sm animate-fade-up-late rounded-3xl border border-white/70 bg-white/60 p-5 shadow-lift backdrop-blur-xl motion-reduce:animate-none dark:border-white/10 dark:bg-white/5 dark:shadow-glow-lg"
       aria-label="Preview of the Clear Count app"
       role="img"
     >
       {/* Top: total + currency switch */}
       <div className="flex items-start justify-between gap-4">
         <div>
-          <p className="text-sm text-ink-500 dark:text-ink-400">Total balance</p>
+          <p className="text-sm text-ink-600 dark:text-ink-300">Total balance</p>
           <p className="mt-1 font-display text-4xl font-bold tracking-tight tabular-nums">
             €4,218.50
           </p>
@@ -37,8 +37,8 @@ function AppMockup() {
             +€86.20 since last week
           </p>
         </div>
-        <div className="flex rounded-full bg-ink-100 p-1 text-xs font-semibold dark:bg-ink-800">
-          <span className="rounded-full bg-white px-2.5 py-1 shadow-soft dark:bg-ink-700 dark:shadow-none">
+        <div className="flex rounded-full bg-ink-100/80 p-1 text-xs font-semibold dark:bg-white/10">
+          <span className="rounded-full bg-white px-2.5 py-1 shadow-soft dark:bg-brand-600 dark:text-white dark:shadow-glow">
             €
           </span>
           <span className="px-2.5 py-1 text-ink-600 dark:text-ink-400">$</span>
@@ -50,7 +50,7 @@ function AppMockup() {
       <svg viewBox="0 0 200 60" className="mt-4 h-20 w-full" aria-hidden="true">
         <path
           d="M0 48 L25 44 L50 46 L75 36 L100 38 L125 28 L150 30 L175 18 L200 12 L200 60 L0 60 Z"
-          className="fill-brand-50 dark:fill-brand-950"
+          className="fill-brand-100/60 dark:fill-brand-500/20"
         />
         <path
           d="M0 48 L25 44 L50 46 L75 36 L100 38 L125 28 L150 30 L175 18 L200 12"
@@ -62,22 +62,22 @@ function AppMockup() {
       </svg>
 
       {/* Accounts */}
-      <ul className="mt-4 divide-y divide-ink-100 dark:divide-ink-800">
+      <ul className="mt-4 divide-y divide-ink-200/70 dark:divide-white/10">
         {accounts.map((account) => (
           <li key={account.name} className="flex items-center justify-between gap-3 py-3">
             <div className="flex items-center gap-3">
-              <span className="flex size-9 items-center justify-center rounded-tile bg-mist-100 font-display text-sm font-bold text-mist-700 dark:bg-mist-900 dark:text-mist-400">
+              <span className="flex size-9 items-center justify-center rounded-tile bg-mist-100 font-display text-sm font-bold text-mist-700 dark:bg-mist-400/15 dark:text-mist-400">
                 {account.name[0]}
               </span>
               <div>
                 <p className="text-sm font-semibold">{account.name}</p>
-                <p className="text-xs text-ink-500 dark:text-ink-400">{account.type}</p>
+                <p className="text-xs text-ink-600 dark:text-ink-300">{account.type}</p>
               </div>
             </div>
             <div className="text-right tabular-nums">
               <p className="text-sm font-semibold">{account.amount}</p>
               {account.converted && (
-                <p className="text-xs text-ink-500 dark:text-ink-400">{account.converted}</p>
+                <p className="text-xs text-ink-600 dark:text-ink-300">{account.converted}</p>
               )}
             </div>
           </li>
@@ -86,11 +86,11 @@ function AppMockup() {
 
       {/* IOUs */}
       <div className="mt-2 grid grid-cols-2 gap-2 text-sm tabular-nums">
-        <div className="rounded-tile bg-gain-50 p-3 dark:bg-gain-900">
+        <div className="rounded-tile bg-gain-50 p-3 dark:bg-gain-400/15">
           <p className="text-xs text-gain-700 dark:text-gain-100">Owed to you</p>
           <p className="font-semibold text-gain-700 dark:text-gain-100">+€120.00</p>
         </div>
-        <div className="rounded-tile bg-loss-50 p-3 dark:bg-loss-900">
+        <div className="rounded-tile bg-loss-50 p-3 dark:bg-loss-400/15">
           <p className="text-xs text-loss-700 dark:text-loss-100">You owe</p>
           <p className="font-semibold text-loss-700 dark:text-loss-100">−€45.00</p>
         </div>
@@ -103,20 +103,22 @@ function Hero() {
   return (
     <section
       id="top"
-      className="bg-linear-to-b from-brand-50 to-white dark:from-brand-950 dark:to-ink-950"
+      className="bg-aurora"
     >
       <div className="mx-auto grid max-w-page items-center gap-12 px-5 py-14 md:px-8 md:py-20 lg:grid-cols-2 lg:gap-16 xl:py-28">
         {/* Text */}
         {/* Text: fades up on load, then the mock-up follows (animate-fade-up-late).
             motion-reduce: no animation for people who turned motion off. */}
         <div className="animate-fade-up text-center motion-reduce:animate-none lg:text-left">
-          <p className="inline-flex items-center gap-2 rounded-full border border-brand-200 bg-white px-3 py-1 text-sm font-medium text-brand-700 dark:border-brand-800 dark:bg-brand-950 dark:text-brand-200">
+          <p className="inline-flex items-center gap-2 rounded-full border border-white/70 bg-white/60 px-3 py-1 text-sm font-medium text-brand-700 shadow-soft backdrop-blur-md dark:border-white/15 dark:bg-white/5 dark:text-brand-200 dark:shadow-none">
             <span className="size-2 rounded-full bg-gain-600 dark:bg-gain-400" aria-hidden="true" />
             Track your totals, not every expense
           </p>
 
           <h1 className="mt-6 text-5xl font-extrabold text-ink-950 md:text-6xl xl:text-hero dark:text-white">
-            Know what you <span className="text-brand-600 dark:text-brand-400">actually</span>{" "}
+            Know what you <span className="bg-linear-to-r from-brand-600 via-mist-600 to-gain-600 bg-clip-text text-transparent dark:from-brand-300 dark:via-mist-400 dark:to-gain-400">
+              actually
+            </span>{" "}
             have.
           </h1>
 

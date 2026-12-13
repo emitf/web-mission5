@@ -86,6 +86,10 @@
   --shadow-soft: 0 1px 2px rgb(36 29 77 / 0.06), 0 4px 16px rgb(36 29 77 / 0.06);
   --shadow-lift: 0 2px 4px rgb(36 29 77 / 0.08), 0 16px 40px rgb(36 29 77 / 0.14);
 
+  /* Glow: a soft purple light around buttons and cards (shadow-glow) */
+  --shadow-glow: 0 0 1.5rem rgb(124 106 221 / 0.45);
+  --shadow-glow-lg: 0 0 3rem rgb(124 106 221 / 0.35);
+
   /* Page width: max-w-page */
   --container-page: 72rem;
 
@@ -130,5 +134,26 @@
   h2,
   h3 {
     @apply font-display tracking-tight;
+  }
+}
+
+/* Aurora: soft blurred patches of brand purple, mist blue and gain green,
+   made only with background gradients (no extra elements, no positioning).
+   @utility makes it work like any Tailwind class: bg-aurora.
+   Each patch has a fixed size, so it fades out before the section ends
+   (no hard edge). The strength is a variable, so dark mode glows more. */
+@utility bg-aurora {
+  background-image:
+    radial-gradient(circle 32rem at 12% 15%, color-mix(in oklab, var(--color-brand-500) var(--aurora-strength), transparent), transparent),
+    radial-gradient(circle 24rem at 88% 55%, color-mix(in oklab, var(--color-gain-400) calc(var(--aurora-strength) * 0.6), transparent), transparent),
+    radial-gradient(circle 26rem at 70% 5%, color-mix(in oklab, var(--color-mist-400) calc(var(--aurora-strength) * 0.8), transparent), transparent);
+}
+
+@layer base {
+  html {
+    --aurora-strength: 28%;
+  }
+  html.dark {
+    --aurora-strength: 42%;
   }
 }

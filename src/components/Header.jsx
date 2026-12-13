@@ -43,7 +43,7 @@ function Header({ theme, onToggleTheme }) {
   }, [menuOpen]);
 
   return (
-    <header className="sticky top-0 z-20 border-b border-ink-100 bg-white/80 backdrop-blur-md dark:border-ink-800 dark:bg-ink-950/80">
+    <header className="sticky top-0 z-20 border-b border-white/60 bg-white/70 backdrop-blur-xl dark:border-white/10 dark:bg-ink-950/70">
       <div className="mx-auto flex h-16 max-w-page items-center justify-between gap-4 px-5 md:px-8">
         {/* Logo */}
         <a
