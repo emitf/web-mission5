@@ -2,6 +2,7 @@
 //
 // Layout: Grid. On mobile it's one column (text, then the mock-up).
 // From lg (1024px) up it becomes two columns side by side.
+import Button from "./Button.jsx";
 import Icon from "./Icon.jsx";
 
 // Example data for the mock-up. The three accounts add up to the total:
@@ -122,19 +123,13 @@ function Hero() {
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-center lg:justify-start">
-            <a
-              href="#get-started"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-brand-600 px-6 py-3.5 font-semibold text-white shadow-soft transition-colors hover:bg-brand-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600 dark:bg-brand-500 dark:shadow-none dark:hover:bg-brand-400 dark:focus-visible:outline-brand-400"
-            >
+            <Button href="#get-started">
               Get started, it's free
               <Icon name="arrowRight" className="size-4" />
-            </a>
-            <a
-              href="#how-it-works"
-              className="inline-flex items-center justify-center rounded-full border border-ink-200 bg-white px-6 py-3.5 font-semibold text-ink-800 transition-colors hover:border-ink-300 hover:bg-ink-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600 dark:border-ink-700 dark:bg-ink-900 dark:text-ink-100 dark:hover:bg-ink-800 dark:focus-visible:outline-brand-400"
-            >
+            </Button>
+            <Button href="#how-it-works" variant="secondary">
               See how it works
-            </a>
+            </Button>
           </div>
 
           <ul className="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-ink-600 lg:justify-start dark:text-ink-300">

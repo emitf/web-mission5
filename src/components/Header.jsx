@@ -4,6 +4,7 @@
 // menu button are shown, and the links open in a panel underneath.
 // From md (768px) up, the links sit in the bar and the menu button hides.
 import { useState } from "react";
+import Button from "./Button.jsx";
 import Icon from "./Icon.jsx";
 
 const links = [
@@ -59,12 +60,12 @@ function Header({ theme, onToggleTheme }) {
             <Icon name={isDark ? "sun" : "moon"} />
           </button>
 
-          <a
-            href="#get-started"
-            className="ml-2 hidden rounded-full bg-brand-600 px-5 py-2.5 text-sm font-semibold text-white shadow-soft transition-colors hover:bg-brand-700 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600 md:inline-flex dark:bg-brand-500 dark:shadow-none dark:hover:bg-brand-400"
-          >
-            Get Clear Count
-          </a>
+          {/* Main button: only from md up (on mobile it's inside the menu) */}
+          <div className="ml-2 hidden md:block">
+            <Button href="#get-started" size="md">
+              Get Clear Count
+            </Button>
+          </div>
 
           <button
             type="button"
@@ -99,13 +100,9 @@ function Header({ theme, onToggleTheme }) {
               </li>
             ))}
           </ul>
-          <a
-            href="#get-started"
-            onClick={() => setMenuOpen(false)}
-            className="mt-3 flex justify-center rounded-full bg-brand-600 px-5 py-3 font-semibold text-white hover:bg-brand-700 dark:bg-brand-500 dark:hover:bg-brand-400"
-          >
+          <Button href="#get-started" onClick={() => setMenuOpen(false)} className="mt-3 w-full">
             Get Clear Count
-          </a>
+          </Button>
         </nav>
       )}
     </header>
