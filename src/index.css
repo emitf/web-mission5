@@ -20,19 +20,20 @@
   --color-*: initial;
   --color-white: #ffffff;
 
-  /* Brand purple, the same #6d5bd0 as the Clear Count app (brand-600).
-     Used for the main actions and the logo. */
-  --color-brand-50: #f3f1fe;
-  --color-brand-100: #e7e3fc;
-  --color-brand-200: #d9d3fb;
-  --color-brand-300: #b9aef5;
-  --color-brand-400: #9483e8;
-  --color-brand-500: #7c6add;
-  --color-brand-600: #6d5bd0;
-  --color-brand-700: #5b4ac0;
-  --color-brand-800: #4a3c9c;
-  --color-brand-900: #3d337d;
-  --color-brand-950: #241d4d;
+  /* Brand blue: the main colour of the page (buttons, icons, links, glows).
+     The logo keeps the app's purple: it's an image (favicon.svg).
+     brand-600 is the main shade: white text on it is 6.2:1. */
+  --color-brand-50: #eff5ff;
+  --color-brand-100: #dce8fe;
+  --color-brand-200: #c0d6fd;
+  --color-brand-300: #93b8fb;
+  --color-brand-400: #5f92f6;
+  --color-brand-500: #3567e4;
+  --color-brand-600: #2457d6;
+  --color-brand-700: #1e45ae;
+  --color-brand-800: #1e3c8c;
+  --color-brand-900: #1d356f;
+  --color-brand-950: #141f42;
 
   /* Ink: cool neutrals for text, borders and dark backgrounds.
      ink-950 is the app's dark background. */
@@ -79,13 +80,13 @@
   --radius-card: 1.25rem;
   --radius-tile: 1rem;
 
-  /* Shadows tinted with the brand purple instead of plain grey */
-  --shadow-soft: 0 1px 2px rgb(36 29 77 / 0.06), 0 4px 16px rgb(36 29 77 / 0.06);
-  --shadow-lift: 0 2px 4px rgb(36 29 77 / 0.08), 0 16px 40px rgb(36 29 77 / 0.14);
+  /* Shadows tinted with the brand blue instead of plain grey */
+  --shadow-soft: 0 1px 2px rgb(20 31 66 / 0.06), 0 4px 16px rgb(20 31 66 / 0.06);
+  --shadow-lift: 0 2px 4px rgb(20 31 66 / 0.08), 0 16px 40px rgb(20 31 66 / 0.14);
 
-  /* Glow: a soft purple light around buttons and cards (shadow-glow) */
-  --shadow-glow: 0 0 1.5rem rgb(124 106 221 / 0.45);
-  --shadow-glow-lg: 0 0 3rem rgb(124 106 221 / 0.35);
+  /* Glow: a soft blue light around buttons and cards (shadow-glow) */
+  --shadow-glow: 0 0 1.5rem rgb(53 103 228 / 0.45);
+  --shadow-glow-lg: 0 0 3rem rgb(53 103 228 / 0.35);
 
   /* Page width: max-w-page */
   --container-page: 72rem;
@@ -134,7 +135,7 @@
   }
 }
 
-/* Aurora: soft blurred patches of brand purple, mist blue and gain green,
+/* Aurora: soft blurred patches of brand blue, mist blue and gain green,
    made only with background gradients (no extra elements, no positioning).
    @utility makes it work like any Tailwind class: bg-aurora.
    Each patch has a fixed size, so it fades out before the section ends

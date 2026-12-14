@@ -15,7 +15,7 @@ const variants = {
     "bg-brand-600 text-white shadow-soft hover:bg-brand-700 hover:shadow-glow focus-visible:outline-brand-600 dark:bg-brand-600 dark:shadow-glow dark:hover:bg-brand-500 dark:hover:shadow-glow-lg dark:focus-visible:outline-brand-400",
   secondary:
     "border border-ink-200 bg-white/60 text-ink-800 backdrop-blur-md hover:border-brand-300 hover:bg-white/80 focus-visible:outline-brand-600 dark:border-white/15 dark:bg-white/5 dark:text-ink-100 dark:hover:border-brand-400/60 dark:hover:bg-white/10 dark:focus-visible:outline-brand-400",
-  // White button for use on top of a purple background
+  // White button for use on top of a blue background
   inverse:
     "bg-white text-brand-700 shadow-lift hover:bg-brand-50 focus-visible:outline-white dark:text-brand-800",
 };

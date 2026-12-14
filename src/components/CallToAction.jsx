@@ -1,7 +1,7 @@
-// Final call to action: a big purple band before the footer.
+// Final call to action: a big blue band before the footer.
 // All the "Get started" / "Get Clear Count" buttons link here.
 //
-// In dark mode the band becomes a deep purple instead of the bright
+// In dark mode the band becomes a deep blue instead of the bright
 // brand colour, so it doesn't glare against the dark page.
 import Button from "./Button.jsx";
 import Icon from "./Icon.jsx";

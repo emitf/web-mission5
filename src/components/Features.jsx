@@ -10,7 +10,7 @@ import Icon from "./Icon.jsx";
 import SectionHeading from "./SectionHeading.jsx";
 
 // One card. `group` lets the inside react when the card is hovered
-// (group-hover:), e.g. the icon tile turns purple.
+// (group-hover:), e.g. the icon tile glows.
 function FeatureCard({ icon, title, text, className = "", children }) {
   return (
     <article
