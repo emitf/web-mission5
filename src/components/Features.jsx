@@ -4,7 +4,8 @@
 // cards spanning more than one cell). Flexbox can't do that cleanly.
 //   Mobile:        1 column, cards stacked
 //   md (768px):    2 columns, the big card takes the full width
-//   xl (1280px):   3 columns, the big card takes 2 columns and 2 rows
+//   xl (1280px):   3 columns in two even rows: the big card (2 columns)
+//                  next to one card, then three cards underneath
 import Icon from "./Icon.jsx";
 import SectionHeading from "./SectionHeading.jsx";
 
@@ -97,7 +98,7 @@ function Features() {
             icon="wallet"
             title="One total, every account"
             text="All your banks, savings and cash in one list, added up into a single total."
-            className="md:col-span-2 xl:row-span-2"
+            className="md:col-span-2"
           >
             <TotalBreakdown />
           </FeatureCard>
@@ -141,7 +142,6 @@ function Features() {
             icon="chart"
             title="Watch your total grow"
             text="Every day you update a balance, a new point is saved. See the trend, week by week."
-            className="xl:col-span-2"
           >
             <HistoryBars />
           </FeatureCard>
